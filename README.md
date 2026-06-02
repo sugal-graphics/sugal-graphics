@@ -1,22 +1,18 @@
-# Hi there 👋
+## Hey, I'm Sugal 👋
 
-I’m [Sugal](https://github.com/sugal-graphics), a BSc (Hons) IT Computer Systems Engineering student at ISMT College.
+CS Engineering student at ISMT College, Nepal. I build desktop apps in C# / .NET and design things in Photoshop and Illustrator.
 
-I enjoy creating designs, building C# applications, and learning networking with Cisco Packet Tracer.
+### What I work with
 
-If an idea pops into my head, chances are i'll build and ship it.  
+`C#` `.NET` `MySQL` `JavaScript` `HTML/CSS` `Cisco Networking` `Photoshop` `Illustrator`
 
-My main tech stack is C#, .NET, MySQL, Cisco Networking, and Graphic Design tools like Photoshop & Illustrator.
+### Projects worth checking out
 
-I've got bunch of pinned projects, but my favourite is the [Youtube Unsubscribe Extension](https://github.com/sugal-graphics/You-tube-Allrounder-Unsubscribe-button).
+- **[YouTube Unsubscribe Extension](https://github.com/sugal-graphics/You-tube-Allrounder-Unsubscribe-button)** — Browser extension for bulk-unsubscribing from YouTube channels
+- **[Hologram Interface ChatGPT](https://github.com/sugal-graphics/Hologram-interface-chatgpt)** — A hologram-style UI for interacting with ChatGPT
+- **[Grade Management System](https://github.com/sugal-graphics/grade-management-system)** — Student grade tracking and management tool
+- **[Design Portfolio](https://github.com/sugal-graphics/graphic-design-portfolio)** — Collection of my graphic design work
 
-### Fun Fact
--I open VS Code more than social media in a day.
+### Get in touch
 
--I prefer light mode rather than dark mode(except for coding)
-
--Your Name is my favourite anime movie.
-
--I use more than 4 web browser.
-
--Hobbies: Anime, Interested in exploring new web browsers, Enjoy eating meat (Pork).
+✉️ sugaldarlami@gmail.com
